@@ -1,0 +1,2 @@
+/Users/vts/Documents/flutter_source/hrm_vnpt/android/app/.cxx/RelWithDebInfo/39732k42/x86/CMakeFiles/rebuild_cache.dir
+/Users/vts/Documents/flutter_source/hrm_vnpt/android/app/.cxx/RelWithDebInfo/39732k42/x86/CMakeFiles/edit_cache.dir
